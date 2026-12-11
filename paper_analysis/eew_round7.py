@@ -4,7 +4,7 @@ Objective: population-weighted mean alarm time of the M = 4 segment (eew_common.
 Primary scenario h = 10 km, vP = 5 km/s, vS = 2.9 km/s; sensitivity h = 20 km, vP = 7, vS = 4.
 Latency: 1 s baseline (0.5 s detection + 0.5 s processing/alert), 3 s pessimistic.
 
-Outputs (SciRep folder + here):
+Outputs:
   p2_v2.pdf                 Fig. 3 middle row (c placements, d alarm time of 4th segment, primary scenario)
   fig_eew_priors.pdf        SI figure: catalogue + designs under uniform / population / hazard priors
   fig_eew_warning.pdf       SI figure: warning vs distance, warned share vs latency

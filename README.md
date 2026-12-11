@@ -265,7 +265,7 @@ be cited as:
                placement on urban fiber-optic networks},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v1.0.0},
+  version   = {v1.1.1},
   doi       = {10.5281/zenodo.20711950},
   url       = {https://doi.org/10.5281/zenodo.20711950}
 }
